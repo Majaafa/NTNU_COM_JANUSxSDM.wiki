@@ -1,0 +1,2 @@
+\subsection{Common Multiprocessing Concepts}
+In this section, specific scenarios related to C and C++ will be discussed. However, many concepts covered here are universal and can be applied to other topics and programming languages.
