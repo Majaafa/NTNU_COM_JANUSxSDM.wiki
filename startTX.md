@@ -1,1 +1,1 @@
-add flow chart
+![image](https://github.com/Majaafa/NTNU_COM_JANUSxSDM/assets/61659291/22e2c457-8326-4e37-b84f-7f188db49725)
