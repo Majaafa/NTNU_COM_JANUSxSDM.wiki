@@ -1,1 +1,1 @@
-![image](https://github.com/Majaafa/NTNU_COM_JANUSxSDM/assets/61659291/306bc1af-9854-4409-9e0b-6e5d9c0f65ad)
+![image](https://github.com/Majaafa/NTNU_COM_JANUSxSDM/assets/61659291/aed5b3e1-8e41-4790-b5f3-b8743754fbb9)
