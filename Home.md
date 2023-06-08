@@ -10,5 +10,4 @@ Table of contents:
 4. startTX
 5. RX_Family
 6. listenOnceRXsimple
-7. How to set up and use "Evo_janusXsdm" 
-8. Recommendation and future work
+7. Recommendation and future work
