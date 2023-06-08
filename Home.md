@@ -7,6 +7,8 @@ Table of contents:
 1. Introduction to consepts
 2. SDMSH and JANUS
 3. Library "Evo_janusXsdm" 
-4. How to set up and use "Evo_janusXsdm" 
-5. Explanation of the Example Code
-6. Recommendation and future work
+4. startTX
+5. RX_Family
+6. listenOnceRXsimple
+7. How to set up and use "Evo_janusXsdm" 
+8. Recommendation and future work
