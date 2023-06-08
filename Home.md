@@ -4,7 +4,7 @@ This wiki includes information about the "Evo_janusXsdm" library. This library i
 The library was created in a bachelor project at NTNU.
 
 Table of contents: 
-1. Introduction to consepts
+1. Introduction to concepts
 2. SDMSH and JANUS
 3. Library "Evo_janusXsdm" 
 4. startTX
